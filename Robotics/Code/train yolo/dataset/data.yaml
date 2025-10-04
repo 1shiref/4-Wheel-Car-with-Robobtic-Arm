@@ -1,0 +1,6 @@
+train: D:/Shiref/plus 2024/Galala University/Semester 8/Robotics Design (AIE351)/projects/Name of Project/Code - Temporary/train yolo/My First Project.v1i.yolov8/train/images
+val: D:/Shiref/plus 2024/Galala University/Semester 8/Robotics Design (AIE351)/projects/Name of Project/Code - Temporary/train yolo/My First Project.v1i.yolov8/valid/images
+test: D:/Shiref/plus 2024/Galala University/Semester 8/Robotics Design (AIE351)/projects/Name of Project/Code - Temporary/train yolo/My First Project.v1i.yolov8/test/images
+
+nc: 1
+names: ['box']
